@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PentaShield - 개인정보처리방침</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .lang-switch {
+            margin-top: 20px;
+        }
+
+        .lang-switch button {
+            background: rgba(255,255,255,0.2);
+            border: 2px solid white;
+            color: white;
+            padding: 8px 20px;
+            margin: 0 5px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .lang-switch button:hover,
+        .lang-switch button.active {
+            background: white;
+            color: #667eea;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .section h3 {
+            color: #555;
+            font-size: 1.2em;
+            margin: 20px 0 10px 0;
+        }
+
+        .section p, .section li {
+            margin-bottom: 10px;
+        }
+
+        .section ul, .section ol {
+            margin-left: 20px;
+        }
+
+        .info-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-left: 4px solid #667eea;
+            margin: 20px 0;
+        }
+
+        .info-box strong {
+            color: #667eea;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        table th, table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        table th {
+            background: #667eea;
+            color: white;
+        }
+
+        table tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+
+        .contact {
+            background: #e8eaf6;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.5em;
+            }
+
+            .content {
+                padding: 20px 15px;
+            }
+
+            table {
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>PentaShield</h1>
+            <p>개인정보처리방침 / Privacy Policy</p>
+            <div class="lang-switch">
+                <button onclick="showLang('ko')" class="active" id="btn-ko">한국어</button>
+                <button onclick="showLang('en')" id="btn-en">English</button>
+            </div>
+        </header>
+
+        <!-- 한국어 버전 -->
+        <div class="content" id="content-ko">
+            <div class="info-box">
+                <p><strong>서비스 제공자:</strong> Fly</p>
+                <p><strong>개발자:</strong> 허재성 (JaeSeong Heo)</p>
+                <p><strong>연락처:</strong> t55300354@gmail.com</p>
+            </div>
+
+            <p>PentaShield (이하 "개발자")는 이용자의 개인정보를 중요시하며, 「개인정보 보호법」, 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 및 관련 법령을 준수하고 있습니다. 본 개인정보처리방침은 PentaShield 앱(이하 "서비스")을 이용하는 사용자에게 적용됩니다.</p>
+
+            <div class="section">
+                <h2>1. 수집하는 개인정보의 항목 및 수집 방법</h2>
+
+                <h3>1.1 필수 수집 정보</h3>
+                <p><strong>익명 로그인 시:</strong></p>
+                <ul>
+                    <li>기기 식별자 (Firebase 익명 사용자 ID)</li>
+                    <li>게임 데이터: 스테이지 클리어 기록, 점수, 레벨 정보</li>
+                    <li>사용자 아이템 및 업그레이드 데이터</li>
+                </ul>
+
+                <p><strong>Google 로그인 시 (선택사항):</strong></p>
+                <ul>
+                    <li>Google 계정 정보: 이메일 주소, 프로필 이름</li>
+                    <li>Google 사용자 ID (UID)</li>
+                    <li>게임 데이터: 스테이지 클리어 기록, 점수, 랭킹 정보</li>
+                </ul>
+
+                <h3>1.2 자동 수집 정보</h3>
+                <p>서비스 이용 과정에서 다음 정보가 자동으로 수집됩니다:</p>
+                <ul>
+                    <li>기기 정보: OS 버전, 기기 모델명, 화면 해상도</li>
+                    <li>앱 사용 기록: 접속 일시, 게임 플레이 시간, 스테이지 진행 상황</li>
+                    <li>IP 주소 및 접속 로그</li>
+                </ul>
+
+                <h3>1.3 수집 방법</h3>
+                <ul>
+                    <li>앱 내 로그인 (익명 또는 Google 로그인)</li>
+                    <li>Firebase SDK를 통한 자동 수집</li>
+                    <li>게임 플레이 중 자동 저장</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>2. 개인정보의 수집 및 이용 목적</h2>
+                <p>개발자는 수집한 개인정보를 다음의 목적으로 이용합니다:</p>
+                <ul>
+                    <li><strong>서비스 제공:</strong> 게임 플레이, 데이터 저장 및 동기화</li>
+                    <li><strong>계정 관리:</strong> 사용자 인증, 로그인/로그아웃 처리</li>
+                    <li><strong>랭킹 시스템:</strong> 전 세계 사용자 간 순위 집계 및 표시</li>
+                    <li><strong>데이터 백업:</strong> Google 계정 연동 시 클라우드 백업 제공</li>
+                    <li><strong>서비스 개선:</strong> 게임 통계 분석, 버그 수정, 기능 개선</li>
+                    <li><strong>부정 이용 방지:</strong> 어뷰징, 치팅 방지 및 보안 유지</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>3. 개인정보의 보유 및 이용 기간</h2>
+
+                <h3>3.1 보유 기간</h3>
+                <ul>
+                    <li><strong>게임 데이터:</strong> 사용자가 앱을 삭제하거나 계정 삭제를 요청할 때까지</li>
+                    <li><strong>랭킹 데이터:</strong> 랭킹 시즌 종료 후 최대 1년</li>
+                    <li><strong>로그 데이터:</strong> 수집일로부터 최대 3개월</li>
+                </ul>
+
+                <h3>3.2 예외 사항</h3>
+                <p>다음의 경우 법령에서 정한 기간 동안 보관합니다:</p>
+                <ul>
+                    <li>소비자의 불만 또는 분쟁 처리: 3년 (전자상거래법)</li>
+                    <li>부정이용 기록: 1년</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. 개인정보의 제3자 제공</h2>
+                <p>개발자는 원칙적으로 이용자의 개인정보를 외부에 제공하지 않습니다. 단, 다음의 경우는 예외로 합니다:</p>
+                <ul>
+                    <li>이용자가 사전에 동의한 경우</li>
+                    <li>법령의 규정에 의거하거나 수사 목적으로 법령에 정해진 절차와 방법에 따라 수사기관의 요구가 있는 경우</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. 개인정보 처리 위탁</h2>
+                <p>서비스 제공을 위해 다음과 같이 개인정보 처리를 위탁하고 있습니다:</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>수탁업체</th>
+                            <th>위탁 업무 내용</th>
+                            <th>개인정보 보유 및 이용기간</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Google LLC (Firebase)</td>
+                            <td>
+                                • 사용자 인증 (Anonymous Auth, Google Sign-In)<br>
+                                • 게임 데이터 저장 (Cloud Firestore)<br>
+                                • 클라우드 스토리지
+                            </td>
+                            <td>회원 탈퇴 시 또는 위탁계약 종료 시까지</td>
+                        </tr>
+                        <tr>
+                            <td>Google LLC (Google Sign-In)</td>
+                            <td>Google 계정 연동 로그인</td>
+                            <td>연동 해제 시 또는 위탁계약 종료 시까지</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>위탁업체는 GDPR 및 관련 개인정보 보호 법령을 준수하며, 개발자는 위탁계약 시 개인정보가 안전하게 관리될 수 있도록 필요한 사항을 규정하고 있습니다.</p>
+            </div>
+
+            <div class="section">
+                <h2>6. 개인정보의 국외 이전</h2>
+                <p>서비스 제공을 위해 아래와 같이 개인정보가 국외로 이전됩니다:</p>
+                <ul>
+                    <li><strong>이전 대상:</strong> Google LLC (Firebase)</li>
+                    <li><strong>이전 국가:</strong> 미국 및 Google 클라우드 서버 위치 국가</li>
+                    <li><strong>이전 일시 및 방법:</strong> 네트워크를 통한 전송 (HTTPS 암호화)</li>
+                    <li><strong>이전 항목:</strong> 사용자 ID, 게임 데이터, 랭킹 정보</li>
+                    <li><strong>이전 목적:</strong> 클라우드 기반 게임 데이터 저장 및 동기화</li>
+                    <li><strong>보유 및 이용기간:</strong> 회원 탈퇴 시까지</li>
+                    <li><strong>개인정보 보호 조치:</strong> Google은 EU-US Privacy Shield 및 GDPR을 준수하며, Firebase는 ISO 27001 인증을 보유하고 있습니다.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>7. 개인정보의 파기 절차 및 방법</h2>
+
+                <h3>7.1 파기 절차</h3>
+                <ul>
+                    <li>이용자가 앱 삭제 또는 계정 삭제를 요청한 경우, 보유 기간이 경과한 개인정보는 지체 없이 파기합니다.</li>
+                    <li>법령에 의해 보존해야 하는 정보는 별도로 분리 보관 후, 기간 경과 시 파기합니다.</li>
+                </ul>
+
+                <h3>7.2 파기 방법</h3>
+                <ul>
+                    <li><strong>전자 파일 형태:</strong> 복구 불가능한 방법으로 영구 삭제</li>
+                    <li><strong>Firestore 데이터:</strong> Firebase Console을 통한 데이터 삭제</li>
+                    <li><strong>로컬 암호화 파일:</strong> 기기에서 완전 삭제</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. 개인정보의 안전성 확보 조치</h2>
+                <p>개발자는 개인정보의 안전성 확보를 위해 다음과 같은 조치를 취하고 있습니다:</p>
+
+                <h3>8.1 기술적 조치</h3>
+                <ul>
+                    <li><strong>암호화:</strong> 사용자 데이터는 AES-256 암호화를 통해 로컬 저장</li>
+                    <li><strong>네트워크 보안:</strong> HTTPS/TLS 프로토콜을 통한 데이터 전송</li>
+                    <li><strong>Firebase Security Rules:</strong> Firestore 접근 권한 제한 (사용자 본인만 데이터 읽기/쓰기 가능)</li>
+                    <li><strong>익명화 처리:</strong> 익명 로그인 사용자는 실명이 아닌 고유 ID로 식별</li>
+                </ul>
+
+                <h3>8.2 관리적 조치</h3>
+                <ul>
+                    <li>개인정보 취급 인원 최소화</li>
+                    <li>내부 관리 계획 수립 및 시행</li>
+                    <li>정기적인 보안 업데이트</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>9. 이용자 및 법정대리인의 권리와 행사 방법</h2>
+                <p>이용자는 언제든지 다음과 같은 권리를 행사할 수 있습니다:</p>
+
+                <h3>9.1 권리 항목</h3>
+                <ul>
+                    <li>개인정보 열람 요구</li>
+                    <li>개인정보 정정 요구</li>
+                    <li>개인정보 삭제 요구 (계정 삭제)</li>
+                    <li>개인정보 처리 정지 요구</li>
+                </ul>
+
+                <h3>9.2 행사 방법</h3>
+                <ul>
+                    <li><strong>앱 내:</strong> 설정 메뉴 > 계정 관리 > 데이터 삭제</li>
+                    <li><strong>이메일:</strong> 아래 개인정보 보호책임자 연락처로 요청</li>
+                    <li><strong>Google 계정:</strong> Google 계정 설정에서 연동 해제 가능</li>
+                </ul>
+                <p>개발자는 요청 접수 후 10일 이내에 조치하고 결과를 통지합니다.</p>
+            </div>
+
+            <div class="section">
+                <h2>10. 개인정보 자동 수집 장치의 설치·운영 및 거부</h2>
+
+                <h3>10.1 수집 항목</h3>
+                <p>서비스는 게임 플레이 기록, 접속 로그, 기기 정보 등을 자동으로 수집합니다.</p>
+
+                <h3>10.2 거부 방법</h3>
+                <ul>
+                    <li>자동 수집을 완전히 거부하려면 앱을 삭제해야 합니다.</li>
+                    <li>Google 로그인을 거부하고 익명 로그인만 사용할 수 있습니다. 단, 이 경우 랭킹 기능 및 클라우드 백업이 제한될 수 있습니다.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>11. 개인정보 보호책임자</h2>
+                <p>개인정보 처리에 관한 업무를 총괄하고, 개인정보 처리와 관련한 정보주체의 불만 처리 및 피해구제를 위하여 아래와 같이 개인정보 보호책임자를 지정하고 있습니다.</p>
+
+                <div class="contact">
+                    <p><strong>개인정보 보호책임자</strong></p>
+                    <p><strong>이름:</strong> 허재성 (JaeSeong Heo)</p>
+                    <p><strong>이메일:</strong> t55300354@gmail.com</p>
+                    <p><strong>처리 기간:</strong> 요청 접수 후 10일 이내</p>
+                </div>
+
+                <p>기타 개인정보 침해에 대한 신고나 상담이 필요한 경우 아래 기관에 문의하실 수 있습니다:</p>
+                <ul>
+                    <li>개인정보 침해신고센터 (privacy.kisa.or.kr / 국번없이 118)</li>
+                    <li>개인정보 분쟁조정위원회 (kopico.go.kr / 1833-6972)</li>
+                    <li>대검찰청 사이버수사과 (spo.go.kr / 국번없이 1301)</li>
+                    <li>경찰청 사이버안전국 (police.go.kr / 국번없이 182)</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>12. 아동의 개인정보 보호</h2>
+                <p>본 서비스는 만 14세 미만 아동으로부터 개인정보를 고의로 수집하지 않습니다. 만약 만 14세 미만 아동의 정보가 수집된 것으로 확인될 경우, 즉시 삭제 조치합니다.</p>
+            </div>
+
+            <div class="section">
+                <h2>13. 고지의 의무</h2>
+                <p>이 개인정보처리방침은 법령·정책 또는 보안기술의 변경에 따라 내용의 추가·삭제 및 수정이 있을 시에는 변경사항 시행일로부터 최소 7일 전에 앱 내 공지사항 또는 이메일을 통해 고지할 것입니다.</p>
+                <p><strong>공고일자:</strong> 2025년 10월 25일<br>
+                <strong>시행일자:</strong> 2025년 11월 01일</p>
+            </div>
+        </div>
+
+        <!-- 영어 버전 -->
+        <div class="content" id="content-en" style="display: none;">
+            <div class="info-box">
+                <p><strong>Service Provider:</strong> Fly</p>
+                <p><strong>Developer:</strong> JaeSeong Heo (허재성)</p>
+                <p><strong>Contact:</strong> t55300354@gmail.com</p>
+            </div>
+
+            <p>PentaShield ("Developer") values user privacy and complies with relevant privacy protection laws including GDPR and CCPA where applicable. This Privacy Policy applies to users of the PentaShield app ("Service").</p>
+
+            <div class="section">
+                <h2>1. Information We Collect</h2>
+
+                <h3>1.1 Required Information</h3>
+                <p><strong>When using Anonymous Login:</strong></p>
+                <ul>
+                    <li>Device identifier (Firebase Anonymous User ID)</li>
+                    <li>Game data: stage clear records, scores, level information</li>
+                    <li>User items and upgrade data</li>
+                </ul>
+
+                <p><strong>When using Google Sign-In (Optional):</strong></p>
+                <ul>
+                    <li>Google account information: email address, profile name</li>
+                    <li>Google User ID (UID)</li>
+                    <li>Game data: stage clear records, scores, ranking information</li>
+                </ul>
+
+                <h3>1.2 Automatically Collected Information</h3>
+                <p>The following information is automatically collected during service use:</p>
+                <ul>
+                    <li>Device information: OS version, device model, screen resolution</li>
+                    <li>App usage records: access time, gameplay duration, stage progress</li>
+                    <li>IP address and access logs</li>
+                </ul>
+
+                <h3>1.3 Collection Methods</h3>
+                <ul>
+                    <li>In-app login (Anonymous or Google Sign-In)</li>
+                    <li>Automatic collection via Firebase SDK</li>
+                    <li>Auto-save during gameplay</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>2. Purpose of Collection and Use</h2>
+                <p>We use collected personal information for the following purposes:</p>
+                <ul>
+                    <li><strong>Service Provision:</strong> Gameplay, data storage and synchronization</li>
+                    <li><strong>Account Management:</strong> User authentication, login/logout processing</li>
+                    <li><strong>Ranking System:</strong> Global user ranking aggregation and display</li>
+                    <li><strong>Data Backup:</strong> Cloud backup when linked with Google account</li>
+                    <li><strong>Service Improvement:</strong> Game statistics analysis, bug fixes, feature improvements</li>
+                    <li><strong>Fraud Prevention:</strong> Anti-abuse, anti-cheating, and security maintenance</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>3. Data Retention Period</h2>
+
+                <h3>3.1 Retention Period</h3>
+                <ul>
+                    <li><strong>Game Data:</strong> Until user deletes the app or requests account deletion</li>
+                    <li><strong>Ranking Data:</strong> Up to 1 year after ranking season ends</li>
+                    <li><strong>Log Data:</strong> Up to 3 months from collection date</li>
+                </ul>
+
+                <h3>3.2 Exceptions</h3>
+                <p>The following data may be retained as required by law:</p>
+                <ul>
+                    <li>Consumer complaints or dispute records: 3 years</li>
+                    <li>Fraud/abuse records: 1 year</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. Third-Party Sharing</h2>
+                <p>We do not share personal information with third parties except:</p>
+                <ul>
+                    <li>With user consent</li>
+                    <li>When required by law or legal process</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. Data Processing Partners</h2>
+                <p>We entrust personal information processing as follows:</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Partner</th>
+                            <th>Processing Tasks</th>
+                            <th>Retention Period</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Google LLC (Firebase)</td>
+                            <td>
+                                • User authentication (Anonymous Auth, Google Sign-In)<br>
+                                • Game data storage (Cloud Firestore)<br>
+                                • Cloud storage
+                            </td>
+                            <td>Until account deletion or contract termination</td>
+                        </tr>
+                        <tr>
+                            <td>Google LLC (Google Sign-In)</td>
+                            <td>Google account login integration</td>
+                            <td>Until disconnection or contract termination</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Partners comply with GDPR and relevant privacy laws. We ensure proper safeguards through contracts.</p>
+            </div>
+
+            <div class="section">
+                <h2>6. International Data Transfer</h2>
+                <p>Personal information is transferred internationally as follows:</p>
+                <ul>
+                    <li><strong>Recipient:</strong> Google LLC (Firebase)</li>
+                    <li><strong>Countries:</strong> United States and Google Cloud server locations</li>
+                    <li><strong>Transfer Method:</strong> Network transmission (HTTPS encryption)</li>
+                    <li><strong>Items Transferred:</strong> User ID, game data, ranking information</li>
+                    <li><strong>Purpose:</strong> Cloud-based game data storage and synchronization</li>
+                    <li><strong>Retention Period:</strong> Until account deletion</li>
+                    <li><strong>Safeguards:</strong> Google complies with EU-US Privacy Shield and GDPR. Firebase is ISO 27001 certified.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>7. Data Deletion</h2>
+
+                <h3>7.1 Deletion Process</h3>
+                <ul>
+                    <li>When users delete the app or request account deletion, personal information is promptly deleted after the retention period.</li>
+                    <li>Information required by law is stored separately and deleted after the legal retention period.</li>
+                </ul>
+
+                <h3>7.2 Deletion Method</h3>
+                <ul>
+                    <li><strong>Electronic files:</strong> Permanently deleted using unrecoverable methods</li>
+                    <li><strong>Firestore data:</strong> Deleted via Firebase Console</li>
+                    <li><strong>Local encrypted files:</strong> Completely removed from device</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. Security Measures</h2>
+                <p>We implement the following security measures:</p>
+
+                <h3>8.1 Technical Measures</h3>
+                <ul>
+                    <li><strong>Encryption:</strong> User data is stored locally using AES-256 encryption</li>
+                    <li><strong>Network Security:</strong> Data transmission via HTTPS/TLS protocol</li>
+                    <li><strong>Firebase Security Rules:</strong> Firestore access control (users can only read/write their own data)</li>
+                    <li><strong>Anonymization:</strong> Anonymous login users are identified by unique IDs, not real names</li>
+                </ul>
+
+                <h3>8.2 Administrative Measures</h3>
+                <ul>
+                    <li>Minimization of personnel handling personal information</li>
+                    <li>Establishment and implementation of internal management plans</li>
+                    <li>Regular security updates</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>9. User Rights</h2>
+                <p>Users may exercise the following rights at any time:</p>
+
+                <h3>9.1 Rights</h3>
+                <ul>
+                    <li>Request access to personal information</li>
+                    <li>Request correction of personal information</li>
+                    <li>Request deletion of personal information (account deletion)</li>
+                    <li>Request suspension of processing</li>
+                </ul>
+
+                <h3>9.2 How to Exercise Rights</h3>
+                <ul>
+                    <li><strong>In-App:</strong> Settings Menu > Account Management > Delete Data</li>
+                    <li><strong>Email:</strong> Contact the Privacy Officer below</li>
+                    <li><strong>Google Account:</strong> Disconnect via Google Account settings</li>
+                </ul>
+                <p>We will respond within 10 days of receiving a request.</p>
+            </div>
+
+            <div class="section">
+                <h2>10. Automatic Data Collection</h2>
+
+                <h3>10.1 Collected Items</h3>
+                <p>The service automatically collects gameplay records, access logs, device information, etc.</p>
+
+                <h3>10.2 How to Refuse</h3>
+                <ul>
+                    <li>To completely refuse automatic collection, you must delete the app.</li>
+                    <li>You can use Anonymous Login instead of Google Sign-In. However, this may limit ranking features and cloud backup.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>11. Privacy Officer</h2>
+                <p>We designate the following Privacy Officer to handle personal information and user complaints:</p>
+
+                <div class="contact">
+                    <p><strong>Privacy Officer</strong></p>
+                    <p><strong>Name:</strong> JaeSeong Heo (허재성)</p>
+                    <p><strong>Email:</strong> t55300354@gmail.com</p>
+                    <p><strong>Response Time:</strong> Within 10 days of request</p>
+                </div>
+
+                <p>For privacy violation reports or consultations in Korea, contact:</p>
+                <ul>
+                    <li>Korea Internet & Security Agency (privacy.kisa.or.kr / 118)</li>
+                    <li>Personal Information Dispute Mediation Committee (kopico.go.kr / 1833-6972)</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>12. Children's Privacy</h2>
+                <p>This service does not knowingly collect personal information from children under 14. If such data is identified, it will be immediately deleted.</p>
+            </div>
+
+            <div class="section">
+                <h2>13. Policy Changes</h2>
+                <p>Changes to this Privacy Policy will be announced at least 7 days in advance through in-app notifications or email.</p>
+                <p><strong>Announcement Date:</strong> October 25, 2025<br>
+                <strong>Effective Date:</strong> November 01, 2025</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 PentaShield. All rights reserved.</p>
+            <p>Developer: JaeSeong Heo | Contact: t55300354@gmail.com</p>
+        </footer>
+    </div>
+
+    <script>
+        function showLang(lang) {
+            const koContent = document.getElementById('content-ko');
+            const enContent = document.getElementById('content-en');
+            const koBtn = document.getElementById('btn-ko');
+            const enBtn = document.getElementById('btn-en');
+
+            if (lang === 'ko') {
+                koContent.style.display = 'block';
+                enContent.style.display = 'none';
+                koBtn.classList.add('active');
+                enBtn.classList.remove('active');
+            } else {
+                koContent.style.display = 'none';
+                enContent.style.display = 'block';
+                koBtn.classList.remove('active');
+                enBtn.classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>
